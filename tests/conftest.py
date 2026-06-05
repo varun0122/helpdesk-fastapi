@@ -9,7 +9,7 @@ from fastapi.testclient import TestClient
 from app.db.base import Base
 from app.dependencies.db import get_db
 from app.main import app
-
+from app.models.user import User
 
 @pytest.fixture(scope="function")
 def test_db_session():
