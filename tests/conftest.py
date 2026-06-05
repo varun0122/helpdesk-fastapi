@@ -11,6 +11,7 @@ from app.dependencies.db import get_db
 from app.main import app
 from app.models.user import User
 from app.models.ticket import Ticket
+from app.models.comment import Comment
 
 @pytest.fixture(scope="function")
 def test_db_session():

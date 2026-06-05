@@ -6,7 +6,7 @@ from sqlalchemy import pool
 from alembic import context
 
 from app.db.base import Base
-from app.models import User, Ticket  # important: ensures model is registered
+from app.models import User, Ticket, Comment  # important: ensures model is registered
 
 config = context.config
 

@@ -25,3 +25,8 @@ class User(Base):
         foreign_keys="Ticket.assigned_to",
         back_populates="assignee",
     )
+    comments = relationship(
+    "Comment",
+    back_populates="user",
+    cascade="all, delete-orphan",
+    )   
